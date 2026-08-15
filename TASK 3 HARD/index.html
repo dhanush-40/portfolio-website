@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Dhanush</h1>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="site-nav" id="site-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="hero">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>Hello — I'm a developer who builds clean, accessible, and responsive web experiences. I enjoy solving problems and learning new technologies.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skills-grid">
+          <li>HTML5</li>
+          <li>CSS3 / Flexbox / Grid</li>
+          <li>JavaScript (ES6+)</li>
+          <li>React</li>
+          <li>Node.js</li>
+          <li>Responsive Design</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Responsive Webpage</h3>
+            <p>A fully responsive webpage built using HTML and CSS that adapts to mobile, tablet, and desktop screen sizes.</p>
+            <p><a href="#">View repository</a></p>
+          </article>
+
+          <article class="project-card">
+            <h3>To-Do Application</h3>
+            <p>A JavaScript to-do app with add, edit, delete, and localStorage persistence to keep tasks between sessions.</p>
+            <p><a href="#">View repository</a></p>
+          </article>
+
+          <article class="project-card">
+            <h3>Personal Portfolio Website</h3>
+            <p>This portfolio site showcases skills, projects, and contact information. Built with HTML, CSS, and vanilla JavaScript.</p>
+            <p><a href="#">View repository</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2>Contact</h2>
+        <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify>
+          <input type="hidden" name="form-name" value="contact">
+          <label for="name">Name</label>
+          <input id="name" name="name" required value="dhanush">
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required value="dhanush@gmail.com">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+
+          <button type="submit">Send Message</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Your Name. Built with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
